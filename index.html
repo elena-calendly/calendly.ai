@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>calendly.ai is for sale</title>
+<meta name="description" content="The premium domain calendly.ai is available. Submit an offer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0b0d12;
+    --card: #141821;
+    --line: #262b37;
+    --text: #f3f4f7;
+    --muted: #9aa1b2;
+    --accent: #7c5cff;
+    --accent-2: #22d3ee;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+  }
+  .glow {
+    position: fixed; inset: -20% -10% auto -10%; height: 70vh; z-index: 0;
+    background: radial-gradient(ellipse at 30% 30%, rgba(124,92,255,.28), transparent 60%),
+                radial-gradient(ellipse at 75% 20%, rgba(34,211,238,.18), transparent 55%);
+    filter: blur(20px); pointer-events: none;
+  }
+  main {
+    position: relative; z-index: 1;
+    flex: 1;
+    max-width: 1100px; margin: 0 auto; padding: 72px 24px 48px;
+    display: grid; grid-template-columns: 1.1fr .9fr; gap: 56px; align-items: center;
+  }
+  .badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    font-size: 13px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase;
+    color: var(--accent-2);
+    border: 1px solid rgba(34,211,238,.35); background: rgba(34,211,238,.08);
+    padding: 6px 12px; border-radius: 999px; margin-bottom: 24px;
+  }
+  .badge .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent-2); box-shadow: 0 0 10px var(--accent-2); }
+  h1 {
+    font-size: clamp(48px, 8vw, 88px); font-weight: 800; letter-spacing: -.035em; line-height: 1;
+    background: linear-gradient(120deg, #fff 30%, #b9a8ff 70%, var(--accent-2));
+    -webkit-background-clip: text; background-clip: text; color: transparent;
+    margin-bottom: 20px;
+  }
+  .lead { font-size: 20px; color: var(--muted); line-height: 1.55; max-width: 520px; margin-bottom: 32px; }
+  .lead strong { color: var(--text); font-weight: 600; }
+  .points { list-style: none; display: grid; gap: 14px; }
+  .points li { display: flex; gap: 12px; align-items: flex-start; color: #d4d8e2; font-size: 16px; line-height: 1.5; }
+  .points svg { flex: none; margin-top: 3px; }
+
+  .card {
+    background: linear-gradient(180deg, rgba(255,255,255,.04), rgba(255,255,255,.01)), var(--card);
+    border: 1px solid var(--line); border-radius: 20px; padding: 32px;
+    box-shadow: 0 30px 80px rgba(0,0,0,.45);
+  }
+  .card h2 { font-size: 24px; font-weight: 700; letter-spacing: -.01em; margin-bottom: 6px; }
+  .card p.sub { color: var(--muted); font-size: 15px; margin-bottom: 24px; }
+  label { display: block; font-size: 14px; font-weight: 500; color: #c9cedb; margin-bottom: 8px; }
+  .field { margin-bottom: 18px; }
+  input, textarea {
+    width: 100%; font: inherit; font-size: 16px; color: var(--text);
+    background: #0e1118; border: 1px solid var(--line); border-radius: 12px;
+    padding: 13px 14px; outline: none; transition: border-color .15s, box-shadow .15s;
+  }
+  input:focus, textarea:focus { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(124,92,255,.18); }
+  textarea { resize: vertical; min-height: 84px; }
+  .money { position: relative; }
+  .money span { position: absolute; left: 14px; top: 50%; transform: translateY(-50%); color: var(--muted); font-weight: 600; }
+  .money input { padding-left: 30px; }
+  .hp { position: absolute; left: -9999px; }
+  button {
+    width: 100%; font: inherit; font-size: 16px; font-weight: 700; color: #fff; cursor: pointer;
+    border: 0; border-radius: 12px; padding: 15px 18px; margin-top: 4px;
+    background: linear-gradient(120deg, var(--accent), #5b8cff);
+    box-shadow: 0 10px 30px rgba(124,92,255,.35);
+    transition: transform .12s, box-shadow .12s, opacity .12s;
+  }
+  button:hover { transform: translateY(-1px); box-shadow: 0 14px 36px rgba(124,92,255,.45); }
+  button:disabled { opacity: .6; cursor: wait; transform: none; }
+  .note { font-size: 13px; color: var(--muted); text-align: center; margin-top: 14px; }
+  .status { display: none; margin-top: 16px; padding: 14px; border-radius: 12px; font-size: 15px; line-height: 1.5; }
+  .status.ok { display: block; background: rgba(34,197,94,.1); border: 1px solid rgba(34,197,94,.35); color: #b8f5cb; }
+  .status.err { display: block; background: rgba(239,68,68,.1); border: 1px solid rgba(239,68,68,.35); color: #fecaca; }
+
+  footer { position: relative; z-index: 1; text-align: center; color: #5f6678; font-size: 13px; padding: 24px; }
+
+  @media (max-width: 860px) {
+    main { grid-template-columns: 1fr; gap: 40px; padding-top: 48px; }
+  }
+</style>
+</head>
+<body>
+<div class="glow"></div>
+
+<main>
+  <section>
+    <div class="badge"><span class="dot"></span>Premium domain for sale</div>
+    <h1>calendly.ai</h1>
+    <p class="lead">Want this domain? <strong>Submit the form and I'll contact you.</strong></p>
+    <ul class="points">
+      <li>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7c5cff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        Short, memorable, and instantly brandable
+      </li>
+      <li>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7c5cff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        The .ai extension — built for AI-first products
+      </li>
+      <li>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#7c5cff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+        Fast, secure transfer once we agree on terms
+      </li>
+    </ul>
+  </section>
+
+  <section class="card">
+    <h2>Make an offer</h2>
+    <p class="sub">Serious offers only. I reply to every one.</p>
+
+    <form id="offer-form" novalidate>
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off">
+
+      <div class="field">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Jane Smith" required>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="jane@company.com" required>
+      </div>
+
+      <div class="field">
+        <label for="offer">How much are you ready to pay for calendly.ai?</label>
+        <div class="money">
+          <span>$</span>
+          <input id="offer" name="offer" type="number" min="1" step="1" inputmode="numeric" placeholder="25000" required>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="message">Anything else? <span style="color:var(--muted);font-weight:400">(optional)</span></label>
+        <textarea id="message" name="message" placeholder="What you plan to build, timeline, questions…"></textarea>
+      </div>
+
+      <button type="submit" id="submit-btn">Submit offer</button>
+      <p class="note">Your details are only used to reply to your offer.</p>
+      <div class="status" id="status" role="status" aria-live="polite"></div>
+    </form>
+  </section>
+</main>
+
+<footer>© <span id="yr"></span> calendly.ai — domain for sale</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  const form = document.getElementById('offer-form');
+  const btn = document.getElementById('submit-btn');
+  const status = document.getElementById('status');
+
+  function show(msg, type) {
+    status.className = 'status ' + type;
+    status.textContent = msg;
+  }
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const name = form.name.value.trim();
+    const email = form.email.value.trim();
+    const offer = form.offer.value.trim();
+
+    if (!name || !email || !offer) return show('Please fill in your name, email, and offer.', 'err');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return show('Please enter a valid email address.', 'err');
+    if (form._honey.value) return; // bot
+
+    btn.disabled = true;
+    btn.textContent = 'Sending…';
+
+    try {
+      const res = await fetch('https://formsubmit.co/ajax/dimovaelena94@gmail.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          _subject: 'New offer for calendly.ai — $' + Number(offer).toLocaleString('en-US'),
+          _template: 'table',
+          _replyto: email,
+          Name: name,
+          Email: email,
+          'Offer (USD)': '$' + Number(offer).toLocaleString('en-US'),
+          Message: form.message.value.trim() || '—'
+        })
+      });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok || data.success === 'false' || data.success === false) throw new Error();
+      form.reset();
+      show("Thanks! Your offer is in. I'll get back to you shortly.", 'ok');
+      btn.textContent = 'Offer sent';
+    } catch (err) {
+      show('Something went wrong. Please try again in a moment.', 'err');
+      btn.disabled = false;
+      btn.textContent = 'Submit offer';
+    }
+  });
+</script>
+</body>
+</html>
